@@ -22,6 +22,8 @@ else
     confidence = size(B)/Size(A)
 
 
+This threshold enables the bot to not only reply to the question it has been asked but additionally give related information that is related to the question.
+
 In addition to this, to expand the solution space, we have implemented a google custom search on "sjsu.edu" domain that is accessed through the google cloud API to provide google search results for the questions.
 ![venn-diagram](http://pranavprem.com/spartabot/273-venn.PNG)
 
