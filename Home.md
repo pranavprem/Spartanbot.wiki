@@ -14,9 +14,18 @@ When a question is asked to the bot, it sends the question to the sentence engin
 
 Here we implemented a scoring solution to analyze and find the required response:
 
-In addition to this, to expand the solution space, we have implemented a google custom search on "sjsu.edu" domain that is accessed through the google cloud API to provide google search results for the questions.
+![Algorithm](http://pranavprem.com/spartabot/threshold.JPG)
 
-<Show project architecture>
+if Size(A)>Size(C)
+    confidence = size(B)/Size(C)
+else
+    confidence = size(B)/Size(A)
+
+
+In addition to this, to expand the solution space, we have implemented a google custom search on "sjsu.edu" domain that is accessed through the google cloud API to provide google search results for the questions.
+![venn-diagram](http://pranavprem.com/spartabot/273-venn.PNG)
+
+![Architecture](http://pranavprem.com/spartabot/spartabot.jpeg)
 
 The project is hosted on Heroku. All configurations are put as config variables in Heroku. A GitHub webhook is set up to deploy to Heroku on pushes or merges to master branch. The bot learns when the procfile is pushed with a worker for "learn.py" and the bot replies when procfile has a worker for "spartanbot.py".
 
